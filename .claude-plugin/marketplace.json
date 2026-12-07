@@ -1,0 +1,28 @@
+{
+  "name": "modelos-seguridad-social-espana-parte-2",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Seguridad Social y accidentes de trabajo: 11 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (incapacidad permanente, accidente de trabajo, cese de actividad, jubilación, ingreso mínimo vital). Parte 2 de 2: recursos, escritos y solicitudes, documentos, certificados y modelos oficiales, otros. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "modelos-seguridad-social-espana-parte-2",
+      "source": "./",
+      "description": "Seguridad Social y accidentes de trabajo: 11 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (incapacidad permanente, accidente de trabajo, cese de actividad, jubilación, ingreso mínimo vital). Parte 2 de 2: recursos, escritos y solicitudes, documentos, certificados y modelos oficiales, otros. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "seguridad-social-y-accidentes-de-trabajo"
+      ]
+    }
+  ]
+}
